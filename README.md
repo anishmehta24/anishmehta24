@@ -92,12 +92,12 @@ Plus Spark, Polars, DuckDB, Apache Beam, Dapr, Celery, pgvector and GitHub Actio
 <!-- PRS:START -->
 | Repository | Pull request | Status |
 |---|---|---|
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | [Keep `pkg @ url` direct references when deduplicating model pip requirements](https://github.com/mlflow/mlflow/pull/28246) | <code>in&nbsp;review</code> |
+| [kubeflow/trainer](https://github.com/kubeflow/trainer) | [fix(manifests): use the configured manager ports and probe paths in the Helm chart](https://github.com/kubeflow/trainer/pull/4540) | <code>in&nbsp;review</code> |
+| [NVIDIA-NeMo/Run](https://github.com/NVIDIA-NeMo/Run) | [fix(slurm): build valid srun flags in SlurmExecutor.srun](https://github.com/NVIDIA-NeMo/Run/pull/725) | <code>in&nbsp;review</code> |
+| [microsoft/kiota-python](https://github.com/microsoft/kiota-python) | [fix(http): handle the date and time type names generated code passes to send_primitive_async](https://github.com/microsoft/kiota-python/pull/928) | <code>in&nbsp;review</code> |
+| [apache/beam](https://github.com/apache/beam) | [[Python] Fix DataFrame min and max on empty or all-NA partitions](https://github.com/apache/beam/pull/41733) | <code>in&nbsp;review</code> |
 | [comet-ml/opik](https://github.com/comet-ml/opik) | [[issue-9861] [SDK] fix: keep parallel root runs in separate traces in the TS LangChain handler](https://github.com/comet-ml/opik/pull/9862) | <code>in&nbsp;review</code> |
-| [feast-dev/feast](https://github.com/feast-dev/feast) | [fix: Keep Map, Json and Struct values intact in DataFrame online writes](https://github.com/feast-dev/feast/pull/7251) | <code>in&nbsp;review</code> |
-| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | [Send plain text and HTML bodies as alternatives in email_send_message](https://github.com/PrefectHQ/prefect/pull/24114) | <code>in&nbsp;review</code> |
-| [openkruise/kruise](https://github.com/openkruise/kruise) | [fix(daemonset): count unavailable old pods against maxUnavailable](https://github.com/openkruise/kruise/pull/2678) | <code>in&nbsp;review</code> |
-| [microsoft/FLAML](https://github.com/microsoft/FLAML) | [fix: loosen percentage tolerance for negative values in lexico_best](https://github.com/microsoft/FLAML/pull/1677) | <code>in&nbsp;review</code> |
-| [microsoft/kiota-python](https://github.com/microsoft/kiota-python) | [fix(abstractions): keep the original part name in multipart bodies](https://github.com/microsoft/kiota-python/pull/918) | <code>merged</code> |
 <!-- PRS:END -->
 
 <sub>Updated daily by a GitHub Action. Pull requests to my own and friends' repos are left out.</sub>
