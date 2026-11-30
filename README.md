@@ -92,12 +92,12 @@ Plus Spark, Polars, DuckDB, Apache Beam, Dapr, Celery, pgvector and GitHub Actio
 <!-- PRS:START -->
 | Repository | Pull request | Status |
 |---|---|---|
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | [Keep `pkg @ url` direct references when deduplicating model pip requirements](https://github.com/mlflow/mlflow/pull/28246) | <code>in&nbsp;review</code> |
-| [kubeflow/trainer](https://github.com/kubeflow/trainer) | [fix(manifests): use the configured manager ports and probe paths in the Helm chart](https://github.com/kubeflow/trainer/pull/4540) | <code>in&nbsp;review</code> |
-| [NVIDIA-NeMo/Run](https://github.com/NVIDIA-NeMo/Run) | [fix(slurm): build valid srun flags in SlurmExecutor.srun](https://github.com/NVIDIA-NeMo/Run/pull/725) | <code>in&nbsp;review</code> |
-| [microsoft/kiota-python](https://github.com/microsoft/kiota-python) | [fix(http): handle the date and time type names generated code passes to send_primitive_async](https://github.com/microsoft/kiota-python/pull/928) | <code>in&nbsp;review</code> |
-| [apache/beam](https://github.com/apache/beam) | [[Python] Fix DataFrame min and max on empty or all-NA partitions](https://github.com/apache/beam/pull/41733) | <code>in&nbsp;review</code> |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | [[issue-9861] [SDK] fix: keep parallel root runs in separate traces in the TS LangChain handler](https://github.com/comet-ml/opik/pull/9862) | <code>in&nbsp;review</code> |
+| [StingraySoftware/stingray](https://github.com/StingraySoftware/stingray) | [Use seed 0 in get_random_state instead of the global random state](https://github.com/StingraySoftware/stingray/pull/1043) | <code>in&nbsp;review</code> |
+| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | [Store infinite values in table artifacts as null](https://github.com/PrefectHQ/prefect/pull/24129) | <code>in&nbsp;review</code> |
+| [openkruise/kruise](https://github.com/openkruise/kruise) | [fix(daemonset): delete succeeded daemon pods so they are recreated](https://github.com/openkruise/kruise/pull/2682) | <code>in&nbsp;review</code> |
+| [galaxy-io/filament](https://github.com/galaxy-io/filament) | [fix(connectors): write NaN and infinite unbounded decimals as null in the MySQL sink](https://github.com/galaxy-io/filament/pull/842) | <code>in&nbsp;review</code> |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [Python: Encode Brave search filter values only once](https://github.com/microsoft/semantic-kernel/pull/14932) | <code>in&nbsp;review</code> |
+| [microsoft/FLAML](https://github.com/microsoft/FLAML) | [fix: keep unordered categorical choices intact in FLOW2 local search](https://github.com/microsoft/FLAML/pull/1680) | <code>in&nbsp;review</code> |
 <!-- PRS:END -->
 
 <sub>Updated daily by a GitHub Action. Pull requests to my own and friends' repos are left out.</sub>
