@@ -92,12 +92,12 @@ Plus Spark, Polars, DuckDB, Apache Beam, Dapr, Celery, pgvector and GitHub Actio
 <!-- PRS:START -->
 | Repository | Pull request | Status |
 |---|---|---|
+| [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(parquet/pqarrow): prune unselected fields in nested struct and list types](https://github.com/apache/arrow-go/pull/1715) | <code>merged</code> |
+| [kubeflow/trainer](https://github.com/kubeflow/trainer) | [fix(manifests): quote the bind addresses in the manager config](https://github.com/kubeflow/trainer/pull/4563) | <code>in&nbsp;review</code> |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [Python: Apply lambda search filters defined on an assignment line](https://github.com/microsoft/semantic-kernel/pull/14961) | <code>in&nbsp;review</code> |
+| [apache/beam](https://github.com/apache/beam) | [[Python] Fix DataFrame var, std, skew and kurtosis with skipna=False](https://github.com/apache/beam/pull/41874) | <code>in&nbsp;review</code> |
 | [feast-dev/feast](https://github.com/feast-dev/feast) | [fix: Accept uuid.UUID values in DataFrame online writes](https://github.com/feast-dev/feast/pull/7265) | <code>in&nbsp;review</code> |
 | [NVIDIA-NeMo/Run](https://github.com/NVIDIA-NeMo/Run) | [fix(cli): load configs written by --to-yaml back with --yaml](https://github.com/NVIDIA-NeMo/Run/pull/729) | <code>in&nbsp;review</code> |
-| [galaxy-io/filament](https://github.com/galaxy-io/filament) | [fix(transform): reject regex_replace templates that refer to missing groups](https://github.com/galaxy-io/filament/pull/855) | <code>in&nbsp;review</code> |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | [[issue-9922] [SDK] fix: keep withResponse() on calls made through trackOpenAI](https://github.com/comet-ml/opik/pull/9924) | <code>in&nbsp;review</code> |
-| [microsoft/kiota-python](https://github.com/microsoft/kiota-python) | [fix(form): only convert unambiguous date/datetime/UUID strings in additional data](https://github.com/microsoft/kiota-python/pull/937) | <code>merged</code> |
-| [arviz-devs/arviz-stats](https://github.com/arviz-devs/arviz-stats) | [Fix bfmi with a single sample dimension](https://github.com/arviz-devs/arviz-stats/pull/591) | <code>in&nbsp;review</code> |
 <!-- PRS:END -->
 
 <sub>Updated daily by a GitHub Action. Pull requests to my own and friends' repos are left out.</sub>
