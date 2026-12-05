@@ -92,12 +92,12 @@ Plus Spark, Polars, DuckDB, Apache Beam, Dapr, Celery, pgvector and GitHub Actio
 <!-- PRS:START -->
 | Repository | Pull request | Status |
 |---|---|---|
-| [comet-ml/opik](https://github.com/comet-ml/opik) | [[issue-10052] [SDK] fix: keep controller, tee() and toReadableStream() on trackOpenAI streams](https://github.com/comet-ml/opik/pull/10053) | <code>in&nbsp;review</code> |
-| [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) | [fix(API): Declare list responses as arrays in the OpenAPI schema](https://github.com/Flagsmith/flagsmith/pull/9225) | <code>in&nbsp;review</code> |
-| [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(parquet/pqarrow): prune unselected fields in nested struct and list types](https://github.com/apache/arrow-go/pull/1715) | <code>merged</code> |
-| [kubeflow/trainer](https://github.com/kubeflow/trainer) | [fix(manifests): quote the bind addresses in the manager config](https://github.com/kubeflow/trainer/pull/4563) | <code>in&nbsp;review</code> |
-| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [Python: Apply lambda search filters defined on an assignment line](https://github.com/microsoft/semantic-kernel/pull/14961) | <code>in&nbsp;review</code> |
-| [apache/beam](https://github.com/apache/beam) | [[Python] Fix DataFrame var, std, skew and kurtosis with skipna=False](https://github.com/apache/beam/pull/41874) | <code>merged</code> |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [Python: Send the Google Search API key in a header](https://github.com/microsoft/semantic-kernel/pull/14994) | <code>in&nbsp;review</code> |
+| [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(parquet/pqarrow): restore time zone when timestamp unit was coerced on write](https://github.com/apache/arrow-go/pull/1741) | <code>in&nbsp;review</code> |
+| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | [Leave out recipient headers that are not given in email_send_message](https://github.com/PrefectHQ/prefect/pull/24218) | <code>in&nbsp;review</code> |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [fix(tool): report a failed last PowerShell statement as an error](https://github.com/agentscope-ai/agentscope/pull/4546) | <code>in&nbsp;review</code> |
+| [microsoft/FLAML](https://github.com/microsoft/FLAML) | [fix: pass the tuned epsilon to the SGD losses that use it](https://github.com/microsoft/FLAML/pull/1696) | <code>in&nbsp;review</code> |
+| [kubeflow/hub](https://github.com/kubeflow/hub) | [fix(csi): drop the embedded host when ?namespace= is set](https://github.com/kubeflow/hub/pull/3522) | <code>in&nbsp;review</code> |
 <!-- PRS:END -->
 
 <sub>Updated daily by a GitHub Action. Pull requests to my own and friends' repos are left out.</sub>
