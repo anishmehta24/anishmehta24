@@ -1,107 +1,93 @@
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <img src="assets/header-light.svg" alt="Anish Mehta, backend and systems engineer, open-source contributor" width="100%" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><img src="assets/header-light.svg" width="100%" alt="Anish Mehta, backend and systems engineer, open-source contributor" /></picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anish-mehta-81080029b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mehtaanish111@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://anishmehta24.github.io/oss-contributions/"><img src="https://img.shields.io/badge/Open%20source%20PRs-24292f?style=flat-square&logo=github&logoColor=white" alt="Open source PRs" /></a>
-  <a href="https://codeforces.com/profile/Anish_2407"><img src="https://img.shields.io/badge/Codeforces-Specialist%201424-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://leetcode.com/anishmehta_24"><img src="https://img.shields.io/badge/LeetCode-Knight%201930-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://anishmehta24.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F1A30?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/anish-mehta-81080029b/"><img src="https://img.shields.io/badge/LinkedIn-0F1A30?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="mailto:mehtaanish111@gmail.com"><img src="https://img.shields.io/badge/Email-0F1A30?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <a href="https://anishmehta24.github.io/oss-contributions/"><img src="https://img.shields.io/badge/Every_merged_PR-0F1A30?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Every merged PR" /></a>
 </p>
-
-## About
-
-I'm a final-year CSE student at BIT Mesra and a software engineering intern at [Clootrack](https://www.clootrack.com/) (since Mar 2026), where I build Python and Go backend services for Clootrack Neo, a no-code analytics platform. Recent work: moving core services from Django to Go, replacing a Spark ingestion path with Polars, and regional Azure Blob caching for large exports.
-
-Outside work I fix bugs in open source, mostly in LLM tooling, data pipelines and cloud-native infra. A typical PR: reproduce the bug, find where it comes from, fix it, and add a test that fails without the fix.
-
-## Open source
-
-| Project | Merged | One fix from there |
-|---|:---:|---|
-| [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 30+ | Ordering bugs in the agent graph scheduler ([#2507](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2507), [#2509](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2509)) |
-| [Comet Opik](https://github.com/comet-ml/opik/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 25+ | Open any LLM span in the playground ([#8725](https://github.com/comet-ml/opik/pull/8725)); close spans of unfinished generators ([#8518](https://github.com/comet-ml/opik/pull/8518)) |
-| Microsoft agent-framework, [FLAML](https://github.com/microsoft/FLAML/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Kiota](https://github.com/microsoft/kiota-python/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 20+ | FLAML time-series forecasting on non-monthly panel data ([#1636](https://github.com/microsoft/FLAML/pull/1636)) |
-| [ArviZ](https://github.com/arviz-devs/arviz-stats/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [PyMC](https://github.com/pymc-devs/pymc/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [PyTensor](https://github.com/pymc-devs/pytensor/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 15+ | `initial` for `max` and `min` in PyTensor ([#2444](https://github.com/pymc-devs/pytensor/pull/2444)); multi-dimensional observations in LOO metrics ([#483](https://github.com/arviz-devs/arviz-stats/pull/483)) |
-| [Apache Beam](https://github.com/apache/beam/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 10 | NaN handling in DataFrame `drop_duplicates`, `duplicated` and `nunique` ([#40571](https://github.com/apache/beam/pull/40571)) |
-| [AWS Powertools](https://github.com/aws-powertools/powertools-lambda-python/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 7 | Skip non-finite metric values with a warning, in Python and TypeScript ([#8797](https://github.com/aws-powertools/powertools-lambda-python/pull/8797)) |
-| [MLflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 6 | Stop `EvaluationDataset.merge_records` from changing the caller's records ([#26730](https://github.com/mlflow/mlflow/pull/26730)) |
-| [Kubeflow](https://github.com/kubeflow/trainer/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) | 4 | Inject distributed-training env vars when a TrainJob omits `spec.trainer` ([#4082](https://github.com/kubeflow/trainer/pull/4082)) |
-
-Also merged into [sqlglot](https://github.com/tobymao/sqlglot/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Hugging Face Hub](https://github.com/huggingface/huggingface_hub/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Keras](https://github.com/keras-team/keras/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Jaeger](https://github.com/jaegertracing/jaeger/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Vitess](https://github.com/vitessio/vitess/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [WasmEdge](https://github.com/WasmEdge/WasmEdge/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Harbor](https://github.com/goharbor/harbor-cli/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [OpenKruise](https://github.com/openkruise/kruise/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [OpenVINO](https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Prefect](https://github.com/PrefectHQ/prefect/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged), [Feast](https://github.com/feast-dev/feast/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged) and [CGAL](https://github.com/CGAL/cgal/pulls?q=is%3Apr+author%3Aanishmehta24+is%3Amerged).
-
-**Every merged PR, refreshed daily:** [anishmehta24.github.io/oss-contributions](https://anishmehta24.github.io/oss-contributions/)
-
-## Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anishmehta24/pcapdoctor">pcapdoctor</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/v/release/anishmehta24/pcapdoctor?style=flat-square&label=release" alt="release" />
-        <img src="https://img.shields.io/github/languages/top/anishmehta24/pcapdoctor?style=flat-square" alt="language" />
-      </p>
-      <p>Reads a packet capture and explains in plain English what went wrong on the network: failed DNS lookups, refused or reset connections, packet loss, TLS handshake failures, and whether a slow request was the server or the network. Hand-written pcap, TCP/IP, DNS, TLS and X.509 parsers checked against Wireshark, plus Wireshark's filter language. <a href="https://github.com/anishmehta24/pcapdoctor/releases/latest">Release ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anishmehta24/microbox">MicroBox</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/languages/top/anishmehta24/microbox?style=flat-square" alt="language" />
-        <img src="https://img.shields.io/github/last-commit/anishmehta24/microbox?style=flat-square" alt="last commit" />
-      </p>
-      <p>A small Linux container runtime, built to learn what happens underneath Docker: namespaces, <code>pivot_root</code>, cgroups v2 resource limits, veth networking, and pulling and running OCI images.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anishmehta24/isolab">IsoLab</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/languages/top/anishmehta24/isolab?style=flat-square" alt="language" />
-        <img src="https://img.shields.io/github/last-commit/anishmehta24/isolab?style=flat-square" alt="last commit" />
-      </p>
-      <p>A transaction isolation simulator: two-phase locking and MVCC engines, deadlock detection, a serializability checker, and a step-through visualizer that shows why an anomaly happens. <a href="https://anishmehta24.github.io/isolab/">Live ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anishmehta24/verse">Verse</a></h3>
-      <p>
-        <img src="https://img.shields.io/github/languages/top/anishmehta24/verse?style=flat-square" alt="language" />
-        <img src="https://img.shields.io/github/last-commit/anishmehta24/verse?style=flat-square" alt="last commit" />
-      </p>
-      <p>A real-time collaborative workspace: docs, code, whiteboard and audio/video in one place. Yjs CRDTs over WebSockets for conflict-free editing, WebRTC calls with Socket.IO signalling. <a href="https://collab-docs-web.onrender.com/">Live ↗</a></p>
-    </td>
-  </tr>
-</table>
-
-Also: [OSS Contributor Engine](https://github.com/anishmehta24/OSS-Contributor-engine), a multi-agent app that matches your GitHub history to open-source issues (FastAPI, Next.js, pgvector).
-
-## Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,go,rust,ts,java,cpp,django,fastapi,nodejs,react,nextjs,postgres,mongodb,redis,docker,azure,aws,git,linux&perline=10" alt="Python, Go, Rust, TypeScript, Java, C++, Django, FastAPI, Node.js, React, Next.js, PostgreSQL, MongoDB, Redis, Docker, Azure, AWS, Git, Linux" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg" /><img src="assets/about-light.svg" width="100%" alt="Now: SWE intern at Clootrack, Go and Python backends for Clootrack Neo since Mar 2026. How I fix bugs: reproduce, find the root cause, fix it upstream, add a test that fails without the fix." /></picture>
 </p>
 
-Plus Spark, Polars, DuckDB, Apache Beam, Dapr, Celery, pgvector and GitHub Actions.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/open-source-dark.svg" /><img src="assets/sections/open-source-light.svg" width="100%" alt="Open source" /></picture></p>
 
-## Latest pull requests
+<!-- ORGS:START -->
+<p align="center">
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3ANVIDIA%20user%3ANVIDIA-NeMo&type=pullrequests" title="NVIDIA: NeMo-Agent-Toolkit, Run"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/NVIDIA-dark.svg" /><img src="assets/orgs/NVIDIA-light.svg" width="112" alt="NVIDIA" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Acomet-ml&type=pullrequests" title="Comet Opik: opik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/comet-ml-dark.svg" /><img src="assets/orgs/comet-ml-light.svg" width="112" alt="Comet Opik" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Amicrosoft&type=pullrequests" title="Microsoft: agent-framework, kiota-python, FLAML, semantic-kernel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/microsoft-dark.svg" /><img src="assets/orgs/microsoft-light.svg" width="112" alt="Microsoft" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Aapache&type=pullrequests" title="Apache: beam, arrow-go, iceberg-python, iceberg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/apache-dark.svg" /><img src="assets/orgs/apache-light.svg" width="112" alt="Apache" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Aarviz-devs&type=pullrequests" title="ArviZ: arviz-stats, arviz-plots, arviz-base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/arviz-devs-dark.svg" /><img src="assets/orgs/arviz-devs-light.svg" width="112" alt="ArviZ" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Aaws-powertools&type=pullrequests" title="AWS Powertools: powertools-lambda-python, powertools-lambda-typescript"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/aws-powertools-dark.svg" /><img src="assets/orgs/aws-powertools-light.svg" width="112" alt="AWS Powertools" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Atobymao&type=pullrequests" title="sqlglot: sqlglot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/tobymao-dark.svg" /><img src="assets/orgs/tobymao-light.svg" width="112" alt="sqlglot" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Amlflow&type=pullrequests" title="MLflow: mlflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/mlflow-dark.svg" /><img src="assets/orgs/mlflow-light.svg" width="112" alt="MLflow" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Akubeflow&type=pullrequests" title="Kubeflow: hub, trainer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/kubeflow-dark.svg" /><img src="assets/orgs/kubeflow-light.svg" width="112" alt="Kubeflow" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Afeast-dev&type=pullrequests" title="Feast: feast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/feast-dev-dark.svg" /><img src="assets/orgs/feast-dev-light.svg" width="112" alt="Feast" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Agalaxy-io&type=pullrequests" title="Galaxy: filament"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/galaxy-io-dark.svg" /><img src="assets/orgs/galaxy-io-light.svg" width="112" alt="Galaxy" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Agoharbor&type=pullrequests" title="Harbor: harbor-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/goharbor-dark.svg" /><img src="assets/orgs/goharbor-light.svg" width="112" alt="Harbor" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Apymc-devs&type=pullrequests" title="PyMC: pytensor, pymc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/pymc-devs-dark.svg" /><img src="assets/orgs/pymc-devs-light.svg" width="112" alt="PyMC" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Ahuggingface&type=pullrequests" title="Hugging Face: huggingface_hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/huggingface-dark.svg" /><img src="assets/orgs/huggingface-light.svg" width="112" alt="Hugging Face" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3APrefectHQ&type=pullrequests" title="Prefect: prefect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/PrefectHQ-dark.svg" /><img src="assets/orgs/PrefectHQ-light.svg" width="112" alt="Prefect" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Aagentscope-ai&type=pullrequests" title="AgentScope: agentscope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/agentscope-ai-dark.svg" /><img src="assets/orgs/agentscope-ai-light.svg" width="112" alt="AgentScope" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Ajaegertracing&type=pullrequests" title="Jaeger: jaeger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/jaegertracing-dark.svg" /><img src="assets/orgs/jaegertracing-light.svg" width="112" alt="Jaeger" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3AWasmEdge&type=pullrequests" title="WasmEdge: WasmEdge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/WasmEdge-dark.svg" /><img src="assets/orgs/WasmEdge-light.svg" width="112" alt="WasmEdge" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3ACGAL&type=pullrequests" title="CGAL: cgal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/CGAL-dark.svg" /><img src="assets/orgs/CGAL-light.svg" width="112" alt="CGAL" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Ageneralaction&type=pullrequests" title="Emdash: emdash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/generalaction-dark.svg" /><img src="assets/orgs/generalaction-light.svg" width="112" alt="Emdash" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Akeras-team&type=pullrequests" title="Keras: keras"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/keras-team-dark.svg" /><img src="assets/orgs/keras-team-light.svg" width="112" alt="Keras" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Aopenkruise&type=pullrequests" title="OpenKruise: kruise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/openkruise-dark.svg" /><img src="assets/orgs/openkruise-light.svg" width="112" alt="OpenKruise" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Aopenvinotoolkit&type=pullrequests" title="OpenVINO: openvino"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/openvinotoolkit-dark.svg" /><img src="assets/orgs/openvinotoolkit-light.svg" width="112" alt="OpenVINO" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Adata-privacy-stack&type=pullrequests" title="Presidio: presidio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/data-privacy-stack-dark.svg" /><img src="assets/orgs/data-privacy-stack-light.svg" width="112" alt="Presidio" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3AStingraySoftware&type=pullrequests" title="Stingray: stingray"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/StingraySoftware-dark.svg" /><img src="assets/orgs/StingraySoftware-light.svg" width="112" alt="Stingray" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Avitessio&type=pullrequests" title="Vitess: vitess"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/vitessio-dark.svg" /><img src="assets/orgs/vitessio-light.svg" width="112" alt="Vitess" /></picture></a>
+<a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aanishmehta24%20user%3Azarr-developers&type=pullrequests" title="Zarr: zarr-python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/zarr-developers-dark.svg" /><img src="assets/orgs/zarr-developers-light.svg" width="112" alt="Zarr" /></picture></a>
+</p>
+<!-- ORGS:END -->
 
-<!-- PRS:START -->
-| Repository | Pull request | Status |
-|---|---|---|
-| [microsoft/kiota-python](https://github.com/microsoft/kiota-python) | [fix(form): return None for invalid boolean values](https://github.com/microsoft/kiota-python/pull/948) | <code>in&nbsp;review</code> |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | [[issue-10115] [SDK] fix: keep the chat.completions.stream() and responses.stream() helpers in trackOpenAI](https://github.com/comet-ml/opik/pull/10116) | <code>in&nbsp;review</code> |
-| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [Python: Send the Google Search API key in a header](https://github.com/microsoft/semantic-kernel/pull/14994) | <code>in&nbsp;review</code> |
-| [apache/arrow-go](https://github.com/apache/arrow-go) | [fix(parquet/pqarrow): restore time zone when timestamp unit was coerced on write](https://github.com/apache/arrow-go/pull/1741) | <code>in&nbsp;review</code> |
-| [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) | [Leave out recipient headers that are not given in email_send_message](https://github.com/PrefectHQ/prefect/pull/24218) | <code>in&nbsp;review</code> |
-| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [fix(tool): report a failed last PowerShell statement as an error](https://github.com/agentscope-ai/agentscope/pull/4546) | <code>in&nbsp;review</code> |
-<!-- PRS:END -->
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/projects-dark.svg" /><img src="assets/sections/projects-light.svg" width="100%" alt="Projects" /></picture></p>
 
-<sub>Updated daily by a GitHub Action. Pull requests to my own and friends' repos are left out.</sub>
+<p align="center">
+  <a href="https://github.com/anishmehta24/pcapdoctor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/pcapdoctor-dark.svg" /><img src="assets/projects/pcapdoctor-light.svg" width="49%" alt="pcapdoctor: explains a packet capture in plain English" /></picture></a>
+  <a href="https://github.com/anishmehta24/microbox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/microbox-dark.svg" /><img src="assets/projects/microbox-light.svg" width="49%" alt="MicroBox: a small Linux container runtime in Go" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/anishmehta24/isolab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/isolab-dark.svg" /><img src="assets/projects/isolab-light.svg" width="49%" alt="IsoLab: a transaction isolation simulator" /></picture></a>
+  <a href="https://github.com/anishmehta24/verse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/verse-dark.svg" /><img src="assets/projects/verse-light.svg" width="49%" alt="Verse: a real-time collaborative workspace" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/anishmehta24/pcapdoctor/releases/latest"><img src="https://img.shields.io/badge/pcapdoctor_release-0F1A30?style=for-the-badge&logo=rust&logoColor=38BDF8" alt="pcapdoctor release" /></a>
+  <a href="https://anishmehta24.github.io/isolab/"><img src="https://img.shields.io/badge/IsoLab_visualizer-0F1A30?style=for-the-badge&logo=python&logoColor=38BDF8" alt="IsoLab visualizer" /></a>
+  <a href="https://collab-docs-web.onrender.com/"><img src="https://img.shields.io/badge/Verse_live-0F1A30?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="Verse live" /></a>
+  <a href="https://github.com/anishmehta24/OSS-Contributor-engine"><img src="https://img.shields.io/badge/OSS_Contributor_Engine-0F1A30?style=for-the-badge&logo=github&logoColor=38BDF8" alt="OSS Contributor Engine" /></a>
+</p>
 
-## Off the keyboard
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/toolbox-dark.svg" /><img src="assets/sections/toolbox-light.svg" width="100%" alt="Toolbox" /></picture></p>
 
-Guitar, singing, and chasing boundaries on the cricket field.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cgo%2Crust%2Cts%2Cjava%2Ccpp%2Cdjango%2Cfastapi%2Cnodejs%2Creact%2Cnextjs%2Cpostgres%2Cmongodb%2Credis%2Cdocker%2Cazure%2Caws%2Cgit%2Cgithubactions%2Clinux&perline=10&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=python,go,rust,ts,java,cpp,django,fastapi,nodejs,react,nextjs,postgres,mongodb,redis,docker,azure,aws,git,githubactions,linux&perline=10&theme=light" alt="Python, Go, Rust, TypeScript, Java, C++, Django, FastAPI, Node.js, React, Next.js, PostgreSQL, MongoDB, Redis, Docker, Azure, AWS, Git, GitHub Actions, Linux" />
+  </picture>
+</p>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-also-dark.svg" /><img src="assets/toolbox-also-light.svg" width="100%" alt="Also: Spark, Polars, DuckDB, Apache Beam, Dapr, Celery, pgvector" /></picture>
+</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/stats-dark.svg" /><img src="assets/sections/stats-light.svg" width="100%" alt="Activity" /></picture></p>
+
+<p>
+  <a href="https://github.com/anishmehta24"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/github-dark.svg" /><img src="assets/stats/github-light.svg" width="100%" alt="GitHub contributions in the last year" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/anishmehta_24"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/leetcode-dark.svg" /><img src="assets/stats/leetcode-light.svg" width="49%" alt="LeetCode contest rating and problems solved" /></picture></a>
+  <a href="https://codeforces.com/profile/Anish_2407"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/codeforces-dark.svg" /><img src="assets/stats/codeforces-light.svg" width="49%" alt="Codeforces rating history" /></picture></a>
+</p>
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" /><img src="assets/footer-light.svg" width="100%" alt="Off the keyboard: guitar, singing, cricket" /></picture>
+</p>
+
+<p align="center"><sub>Logos, counts and activity cards are redrawn daily by a GitHub Action. Pull requests to my own and friends' repos are left out.</sub></p>
